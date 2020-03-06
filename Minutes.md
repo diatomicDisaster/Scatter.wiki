@@ -3,6 +3,7 @@ ___wooooo Minutes wooooooo___
 Items to clarify/change/add in code:
 1. Lara needs to calculate beta_abs and beta_sca values for chosen abundances for cells in the grid. 
 2. We need to figure out how to account for photons moving between grids. Possible approach: allow photons that leave the sides to come back? (Wilf should edit this sentence in case Lara has misunderstood). Lara will clarify modelling approach with Giovanna; griz size, location, boundary conditions for transit. 
+3. Lara will clean up/add rigour to the overleaf write-up.
 
 
 Questions to answer about methodology:
